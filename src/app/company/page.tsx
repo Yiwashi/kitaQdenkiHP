@@ -37,7 +37,7 @@ export default function CompanyPage() {
             </div>
             <p className="flex items-center gap-2">
               <Phone className="h-4 w-4 text-red-500" />
-              <span>(TEL/FAX)093-882-3025</span>
+              <span>(TEL/FAX)093-882-3035</span>
             </p>
             <p className="mt-10">(工場)</p>
             <div className="flex items-center gap-2">
@@ -145,7 +145,7 @@ export default function CompanyPage() {
           <Card className="mb-10">
             <CardContent className="p-6">
               <h2 className="text-3xl font-bold mb-6 text-red-600 border-b pb-2">
-                登録電気工事業者
+                みなし登録電気工事業者
               </h2>
               <Table className="text-xl">
                 <TableBody className="text-xl">

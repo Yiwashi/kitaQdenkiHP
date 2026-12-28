@@ -34,7 +34,7 @@ export default function ContactPage() {
               <Phone className="h-10 w-10 text-red-600 mt-1" />
               <div>
                 <h3 className="text-2xl font-bold mb-2">お電話でのお問い合わせ(工場)</h3>
-                <a href="tel:0938823025" className="text-blue-600 underline text-lg">
+                <a href="tel:0939539337" className="text-blue-600 underline text-lg">
                   093-953-9337
                 </a>
               </div>
