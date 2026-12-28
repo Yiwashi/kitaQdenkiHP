@@ -18,7 +18,7 @@ export default function Footer() {
             </div>
             <p className="flex items-center gap-2">
               <Phone className="h-4 w-4 text-red-500" />
-              <span>(TEL/FAX)093-882-3025</span>
+              <span>(TEL/FAX)093-882-3035</span>
             </p>
             <p>(工場)</p>
             <div className="flex items-center gap-2">
